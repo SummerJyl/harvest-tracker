@@ -3,6 +3,7 @@
 **Why I built this:** I grow produce in my San Diego garden to donate to local food banks. I wanted a simple way to log each harvest and see how much actually reaches the people who need it, and to build the kind of dependable tool small community organizations often can't afford to commission.
 
 **Live demo:** https://your-app.vercel.app
+Harvest Tracker screens: login, harvests, food banks, and totals(docs/screenshots.png)
 
 A small web app for logging garden harvests and tracking what gets donated to local food banks.
 
